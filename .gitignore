@@ -1,0 +1,40 @@
+# Generated experiment artifacts (checkpoints, predictions, figures)
+workdir/
+
+# Corpus files are not redistributed
+data/*.txt
+data/*.conll
+
+# Secrets
+.env
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# LaTeX build files
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.toc
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+paper/*.pdf
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

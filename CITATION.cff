@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: If you use this code, please cite it as below.
+title: Can LLMs Replace Fine-tuned Models for Arabic NER? A Zero-shot and Few-shot Evaluation on Wojood
+type: software
+authors:
+- family-names: Mahammedi
+  given-names: Anes Abdelouahab
+  affiliation: Department of Computer Science, Faculty of Science, University of Naama; EEDIS Lab., Algeria
+- family-names: Bouziane
+  given-names: Abdelghani
+  affiliation: Department of Computer Science, Faculty of Science, University of Naama; EEDIS Lab., Algeria
+- family-names: Yahiaoui
+  given-names: Yasser
+  affiliation: Department of Computer Science, Faculty of Science, University of Naama; EEDIS Lab., Algeria
+- family-names: Bouchiha
+  given-names: Djelloul
+  affiliation: Department of Computer Science, Faculty of Science, University of Naama; EEDIS Lab., Algeria
+repository-code: https://github.com/MahammediAnesAbdelouahab/arabic-ner-llm-eval
+license: MIT
+keywords:
+- Arabic NLP
+- Named Entity Recognition
+- Large Language Models
+- Wojood
+preferred-citation:
+  type: generic
+  title: Can LLMs Replace Fine-tuned Models for Arabic NER? A Zero-shot and Few-shot Evaluation on Wojood
+  authors:
+  - family-names: Mahammedi
+    given-names: Anes Abdelouahab
+    affiliation: Department of Computer Science, Faculty of Science, University of Naama; EEDIS Lab., Algeria
+  - family-names: Bouziane
+    given-names: Abdelghani
+    affiliation: Department of Computer Science, Faculty of Science, University of Naama; EEDIS Lab., Algeria
+  - family-names: Yahiaoui
+    given-names: Yasser
+    affiliation: Department of Computer Science, Faculty of Science, University of Naama; EEDIS Lab., Algeria
+  - family-names: Bouchiha
+    given-names: Djelloul
+    affiliation: Department of Computer Science, Faculty of Science, University of Naama; EEDIS Lab., Algeria
+  year: 2026
+  url: https://www.researchgate.net/publication/417397886_Can_LLMs_Replace_Fine-tuned_Models_for_Arabic_NER_A_Zero-shot_and_Few-shot_Evaluation_on_Wojood
+  notes: Book chapter, to appear. Chapter number will be added after publication.
